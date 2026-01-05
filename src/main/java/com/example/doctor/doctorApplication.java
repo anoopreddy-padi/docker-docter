@@ -1,13 +1,13 @@
-package com.example.patient;
+package com.example.doctor;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class PatientApplication {
+public class doctorApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(PatientApplication.class, args);
+		SpringApplication.run(doctorApplication.class, args);
 	}
 
 }
