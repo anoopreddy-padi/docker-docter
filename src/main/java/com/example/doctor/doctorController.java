@@ -33,7 +33,8 @@ public class DoctorController {
 
     @GetMapping("/getPatientFromDoctorService")
     public String getPatientFromDoctorService(){
-        String patientUrl = "http://patient-service/8080/api/getAllPatients";
+        System.out.println("from getPatientFromDoctorService");
+        String patientUrl = "http://patient-service:8080/api/getAllPatients";
         return restTemplate.getForObject(patientUrl, String.class);
     }
 
