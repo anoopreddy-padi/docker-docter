@@ -16,8 +16,8 @@ public class doctorController {
         return "All doctors";
     }
 
-    @GetMapping("/getdoctor/{id}")
-    public String getdoctorById(@PathVariable int id){
+    @GetMapping("/getDoctor/{id}")
+    public String getDoctorById(@PathVariable int id){
         return "doctor"+id;
     }
 }
